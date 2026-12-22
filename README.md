@@ -10,6 +10,7 @@
 <br><br>
 
 <a href="https://sachin.page/"><img src="./assets/icons/badge-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://htmlpreview.github.io/?https://github.com/FNICKE/FNICKE/blob/main/About-me.html"><img src="./assets/icons/badge-about-me.svg" alt="About me" /></a>
 <a href="https://www.linkedin.com/in/sachin-rathod-469168310/"><img src="./assets/icons/badge-linkedin.svg" alt="LinkedIn" /></a>
 <a href="mailto:rathodsachin0766@gmail.com"><img src="./assets/icons/badge-email.svg" alt="Email" /></a>
 <a href="https://www.instagram.com/insane_sachin_666/"><img src="./assets/icons/badge-instagram.svg" alt="Instagram" /></a>
