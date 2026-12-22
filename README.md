@@ -1,312 +1,67 @@
-# 🚀 Sachin Rathod - Full Stack Developer | Tech Enthusiast
-
-<div align="center">
-  
-  <!-- 3D Rotating Title -->
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=45&center=true&vCenter=true&width=800&height=80&color=F4FF35,00D4FF,FF6B6B,4ECDC4,45B7D1&duration=3000&pause=1000&multiline=false&lines=Hi+There!+👋+Welcome+to+My+Universe;👋+Sachin+Rathod+%7C+Full+Stack+Developer;Passionate+Software+Developer+🚀;Building+Digital+Experiences+✨;Tech+Enthusiast+%7C+Problem+Solver;Open+Source+Contributor+💻" alt="Animated Title" />
-
-## 🎨 Portfolio Showcase  
-
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Click_Here-1abc9c?style=for-the-badge&logo=netlify&logoColor=white)](https://sachin.page/) 
-
-
-✨ *Explore my collection of projects, hackathon work, and full-stack innovations.* ✨   
-
-</div>
-</div>
-
-<!-- 3D Animated Banner -->
-<p align="center">
-    <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Coding Animation" width="400">
-</p>
-
-<div align="center">
-  
-  <!-- Profile Views with Enhanced Design -->
-  <img src="https://komarev.com/ghpvc/?username=fnicke&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/fnicke?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/fnicke?label=Stars&style=for-the-badge&color=yellow" alt="Stars" />
-  
-</div>
-
----
-
-## 🌟 Interactive Profile Stats
-
-<div align="center">
-  
-  <!-- 3D GitHub Stats Cards -->
-  <img height="200" src="https://github-readme-stats.vercel.app/api?username=fnicke&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=FFFFFF&border_radius=15" />
-  <img height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=fnicke&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F8D866&fire=F85D7F&currStreakLabel=FFFFFF&border_radius=15" />
-  
-</div>
-
-<div align="center">
-  
-  <!-- Most Used Languages with 3D Effect -->
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fnicke&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=FFFFFF&border_radius=15" />
-  
-</div>
-
----
-
-## 🎯 About Me - Interactive Profile
-
-<div align="center">
-
-🎓 B.E. IN COMPUTER ENGINEERING — GRADUATE (2026)
-Saraswati College Of Engineering
-
-🌐 Full-Stack Developer | Fresh Graduate | Tech Innovator
-💻 Building scalable, interactive web applications
-🚀 Currently mastering React, Vue.js & Modern Tech
-🔍 Actively seeking Software Engineering / Full Stack roles
-🎯 2026 Goals: Land a great role, Open Source, Scalable Apps
-🌱 Learning: TypeScript, GraphQL, Serverless Architecture
-
-</div>
-
-
-
----
-
-## 🌐 Connect With Me - Social Universe
-
-<div align="center">
-
-<!-- Animated Social Icons -->
-<a href="https://discord.gg/Fnicke" target="_blank">
-  <img src="https://img.shields.io/badge/🎮_Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord" />
-</a>
-<a href="https://www.linkedin.com/in/sachin-rathod-469168310/" target="_blank">
-  <img src="https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" />
-</a>
-<a href="https://www.instagram.com/insane_sachin_666/?hl=en" target="_blank">
-  <img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" />
-</a>
-<a href="https://www.facebook.com/p/Sachin-Rathod-100040887106473/" target="_blank">
-  <img src="https://img.shields.io/badge/👥_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook" />
-</a>
-<a href="mailto:rathodsachin0766@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/📧_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email" />
+<a href="https://sachin.page/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <img src="./assets/header-light.svg" width="100%" alt="Sachin Rathod, Software Engineer and Full Stack Developer in Mumbai, India" />
+  </picture>
 </a>
 
+<br><br>
+
+<a href="https://sachin.page/"><img src="https://img.shields.io/badge/Portfolio-sachin.page-d4420c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/sachin-rathod-469168310/"><img src="https://img.shields.io/badge/LinkedIn-Connect-24292f?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:rathodsachin0766@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-24292f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/insane_sachin_666/"><img src="https://img.shields.io/badge/Instagram-Follow-24292f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
 </div>
 
----
+## About me
 
-## 💫 Tech Stack Universe
+I'm a software engineer in Mumbai who builds websites, web apps and mobile apps end to end, from the database to the interface.
+
+- **Work:** full stack development, with freelance client work since 2024
+- **Education:** B.E. in Computer Engineering, Saraswati College of Engineering (2022–2026)
+- **Going deeper on:** TypeScript, cloud deployments and AI-integrated apps
+- **How I work:** readable code, simple interfaces, always learning
+
+## Tech stack
+
+| | |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,vue,angular,html,css,sass" height="40" alt="Next.js, React, TypeScript, JavaScript, Vue.js, Angular, HTML, CSS, Sass" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,java,spring" height="40" alt="Node.js, Express.js, Java, Spring Boot" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart" height="40" alt="Flutter, Dart" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="40" alt="MySQL, PostgreSQL, MongoDB" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="40" alt="Git, GitHub, VS Code" /> |
+| **Learning** | <img src="https://skillicons.dev/icons?i=redis,tensorflow" height="40" alt="Redis, TensorFlow" /> |
+
+**AI-assisted development:** Claude · GitHub Copilot · Cursor · Antigravity · ChatGPT
+
+## GitHub activity
 
 <div align="center">
 
-### 🎨 **Frontend Mastery**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=fnicke&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff5c26&icon_color=ff5c26&text_color=c9d1d9&ring_color=ff5c26" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=fnicke&show_icons=true&hide_border=true&bg_color=ffffff&title_color=d4420c&icon_color=d4420c&text_color=1f2328&ring_color=d4420c" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=fnicke&hide_border=true&background=0d1117&ring=ff5c26&fire=ff5c26&currStreakLabel=ff5c26&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=fnicke&hide_border=true&background=ffffff&ring=d4420c&fire=d4420c&currStreakLabel=d4420c&currStreakNum=1f2328&sideNums=1f2328&sideLabels=1f2328&dates=59636e&stroke=d0d7de" alt="GitHub streak" />
+</picture>
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=html" width="50" height="50"/><br>
-      <sub><b>HTML</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=css" width="50" height="50"/><br>
-      <sub><b>CSS</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=js" width="50" height="50"/><br>
-      <sub><b>JavaScript</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=ts" width="50" height="50"/><br>
-      <sub><b>TypeScript</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=sass" width="50" height="50"/><br>
-      <sub><b>SASS</b></sub><br>
-    </td>
-  </tr>
-</table>
+### Snake game
 
-### 🎯 **Framework Arsenal**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FNICKE/FNICKE/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/FNICKE/FNICKE/output/github-snake.svg" width="100%" alt="Animated snake eating my GitHub contribution graph" />
+</picture>
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=react" width="50" height="50"/><br>
-      <sub><b>React.js</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=vue" width="50" height="50"/><br>
-      <sub><b>Vue.js</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=nextjs" width="50" height="50"/><br>
-      <sub><b>Next.js</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=angular" width="50" height="50"/><br>
-      <sub><b>Angular</b></sub><br>
-    </td>
-  </tr>
-</table>
+<br><br>
 
-### ⚙️ **Backend Powerhouse**
+<img src="https://komarev.com/ghpvc/?username=fnicke&label=Profile%20views&color=d4420c&style=flat-square" alt="Profile views" />
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50"/><br>
-      <sub><b>Node.js</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=express" width="50" height="50"/><br>
-      <sub><b>Express.js</b></sub><br>
-    </td>
-   <td align="center" width="120">
-  <img src="https://skillicons.dev/icons?i=java" width="50" height="50"/><br>
-  <sub><b>Java</b></sub><br>
-</td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=spring" width="50" height="50"/><br>
-      <sub><b>Spring Boot</b></sub><br>
-    </td>
-  </tr>
-</table>
+<i>"Code is poetry written in logic."</i>
 
-### 🗄️ **Database**
-
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=mysql" width="50" height="50"/><br>
-      <sub><b>MySQL</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="50" height="50"/><br>
-      <sub><b>MongoDB</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=postgresql" width="50" height="50"/><br>
-      <sub><b>PostgreSQL</b></sub><br>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=redis" width="50" height="50"/><br>
-      <sub><b>Redis</b></sub><br>
-      <sub>⚡ Learning</sub>
-    </td>
-  </tr>
-</table>
-
-### 🤖 **AI/ML & Tools**
-
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=tensorflow" width="50" height="50"/><br>
-      <sub><b>TensorFlow</b></sub><br>
-      <sub>🧠 Learning</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=git" width="50" height="50"/><br>
-      <sub><b>Git</b></sub><br>
-      <sub>🌿 Expert</sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=vscode" width="50" height="50"/><br>
-      <sub><b>VS Code</b></sub><br>
-      <sub>💙 Daily Driver</sub>
-    </td>
-  </tr>
-</table>
-
-### 🤖 **AI-Assisted Development**
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-<img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-
-</div>
-
-</div>
----
-
-### 🎯 **Coding Activity**
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fnicke&theme=radical" width="100%" alt="Profile Summary"/>
-
-</div>
-
----
-## 💭 Random Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
-
-</div>
-
----
-
-## ⚡ Fun Facts & Hobbies
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="100">
-      <br><sub><b>Code Ninja</b></sub>
-      <br><sub>Debugging at 3 AM</sub>
-    </td>
-    <td align="center">
-      <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="100">
-      <br><sub><b>Coffee Addict</b></sub>
-      <br><sub>Fuel for coding sessions</sub>
-    </td>
-    <td align="center">
-      <img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="100">
-      <br><sub><b>Tech Explorer</b></sub>
-      <br><sub>Always learning new tech</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-### 💝 Thank You for Visiting!
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=600&height=50&color=00D4FF&duration=4000&pause=3000&lines=Thanks+for+checking+out+my+profile!;Let's+connect+and+build+something+amazing!;Happy+Coding!+🚀✨" alt="Thank You Message" />
-
-### 🌟 **"Code is poetry written in logic"** 🌟
-
----
-
-<sub>💡 **Tip**: Pin this repository to keep track of my latest updates!</sub>
-
-</div>
-
-<!-- Hidden ASCII Art for Fun -->
-<!--
-    ____             _     _          ____       _   _               _ 
-   / ___|  __ _  ___| |__ (_)_ __    |  _ \ __ _| |_| |__   ___   __| |
-   \___ \ / _` |/ __| '_ \| | '_ \   | |_) / _` | __| '_ \ / _ \ / _` |
-    ___) | (_| | (__| | | | | | | |  |  _ < (_| | |_| | | | (_) | (_| |
-   |____/ \__,_|\___|_| |_|_|_| |_|  |_| \_\__,_|\__|_| |_|\___/ \__,_|
-                                                                       
-   Full Stack Developer | Tech Enthusiast | Problem Solver
--->
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Happy%20Coding!&fontSize=16&fontAlignY=65&desc=Sachin%20Rathod%20|%20Full%20Stack%20Developer&descAlignY=50&descAlign=62" width="100%"/>
 </div>
