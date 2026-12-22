@@ -1,21 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Sachin Rathod, Software Engineer and Full Stack Developer, Mumbai, India">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 380" width="880" height="380" role="img" aria-label="Sachin Rathod, Software Engineer, Full Stack Developer and AI agent builder, Mumbai, India">
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#d4420c" stop-opacity=".32"/><stop offset="1" stop-color="#d4420c" stop-opacity="0"/></radialGradient>
+  </defs>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     .l { animation: in .6s ease-out both; }
     .b { animation-delay: .25s } .c { animation-delay: .5s } .d { animation-delay: .8s } .e { animation-delay: 1.1s }
     .cur { animation: blink 1.1s steps(1) infinite; }
+    .glow { transform-origin: 690px 210px; animation: pulse 5s ease-in-out infinite; }
+    .in, .out { offset-rotate: 0deg; animation: orbit linear infinite; }
+    .in { offset-path: path("M690 140a70 70 0 1 1 -.01 0Z"); animation-duration: 26s; }
+    .out { offset-path: path("M690 84a126 126 0 1 1 -.01 0Z"); animation-duration: 48s; animation-direction: reverse; }
+    @keyframes orbit { from { offset-distance: 0% } to { offset-distance: 100% } }
     @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
     @keyframes blink { 50% { opacity: 0 } }
-    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none } }
+    @keyframes pulse { 50% { transform: scale(1.12) } }
+    @media (prefers-reduced-motion: reduce) { .l, .cur, .glow { animation: none } .in, .out { animation-play-state: paused } }
   </style>
-  <rect x="1" y="1" width="878" height="298" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="878" height="378" rx="14" fill="#ffffff" stroke="#d0d7de"/>
   <path d="M1 41H879" stroke="#d0d7de"/>
   <circle cx="24" cy="21" r="6" fill="#d4420c"/><circle cx="44" cy="21" r="6" fill="#d0d7de"/><circle cx="64" cy="21" r="6" fill="#d0d7de"/>
   <text x="440" y="26" text-anchor="middle" class="mono" font-size="13" fill="#59636e">sachin@mumbai: ~</text>
-  <text x="40" y="84" class="mono l" font-size="16" fill="#59636e"><tspan fill="#d4420c">$</tspan> whoami</text>
-  <text x="38" y="146" class="sans l b" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Sachin Rathod</text>
-  <text x="40" y="184" class="sans l c" font-size="22" fill="#d4420c">Software Engineer &amp; Full Stack Developer</text>
-  <text x="40" y="226" class="mono l d" font-size="16" fill="#59636e"><tspan fill="#d4420c">$</tspan> cat stack.txt</text>
-  <text x="40" y="258" class="mono l e" font-size="16" fill="#1f2328">Next.js · React · Node.js · Java · MySQL · Flutter <tspan class="cur" fill="#d4420c">█</tspan></text>
+
+  <text x="40" y="92" class="mono l" font-size="16" fill="#59636e"><tspan fill="#d4420c">$</tspan> whoami</text>
+  <text x="38" y="156" class="sans l b" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Sachin Rathod</text>
+  <text x="40" y="196" class="sans l c" font-size="22" fill="#d4420c">Software Engineer &amp; Full Stack Developer</text>
+  <text x="40" y="246" class="mono l d" font-size="16" fill="#59636e"><tspan fill="#d4420c">$</tspan> cat focus.txt</text>
+  <text class="mono l e" font-size="16" fill="#1f2328"><tspan x="40" y="278">Web apps, mobile apps, APIs</tspan><tspan x="40" y="304">AI agents and LLM integrations</tspan><tspan x="40" y="330">Machine learning <tspan class="cur" fill="#d4420c">█</tspan></tspan></text>
+
+  <circle class="glow" cx="690" cy="210" r="120" fill="url(#glow)"/>
+  <g fill="none" stroke="#d0d7de"><circle cx="690" cy="210" r="70"/><circle cx="690" cy="210" r="126" stroke-dasharray="3 7"/></g>
+  <circle cx="690" cy="210" r="34" fill="#d4420c"/>
+  <text x="690" y="219" text-anchor="middle" class="sans" font-size="25" font-weight="700" fill="#ffffff">SR</text>
+  <g class="mono" font-size="13" text-anchor="middle">
+    <g class="in" style="animation-delay:-0.0s"><rect x="-30" y="-13" width="60" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">React</text></g>
+    <g class="in" style="animation-delay:-8.7s"><rect x="-26" y="-13" width="52" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">Node</text></g>
+    <g class="in" style="animation-delay:-17.3s"><rect x="-26" y="-13" width="52" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">Java</text></g>
+    <g class="out" style="animation-delay:-0.0s"><rect x="-34" y="-13" width="68" height="26" rx="13" fill="#ffffff" stroke="#d4420c"/><text y="4.5" fill="#d4420c">Claude</text></g>
+    <g class="out" style="animation-delay:-8.0s"><rect x="-34" y="-13" width="68" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">Python</text></g>
+    <g class="out" style="animation-delay:-16.0s"><rect x="-46" y="-13" width="92" height="26" rx="13" fill="#ffffff" stroke="#d4420c"/><text y="4.5" fill="#d4420c">LangGraph</text></g>
+    <g class="out" style="animation-delay:-24.0s"><rect x="-38" y="-13" width="76" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">Flutter</text></g>
+    <g class="out" style="animation-delay:-32.0s"><rect x="-34" y="-13" width="68" height="26" rx="13" fill="#ffffff" stroke="#d4420c"/><text y="4.5" fill="#d4420c">Gemini</text></g>
+    <g class="out" style="animation-delay:-40.0s"><rect x="-38" y="-13" width="76" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/><text y="4.5" fill="#1f2328">Next.js</text></g>
+  </g>
 </svg>

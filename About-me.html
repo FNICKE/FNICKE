@@ -34,14 +34,20 @@
   section > * { min-width:0; }
   h2 { font-size:1.9rem; line-height:1.15; }
   p + p { margin-top:16px; }
-  dl > div, li { display:grid; grid-template-columns:120px 1fr; gap:4px 24px; padding:14px 0; border-bottom:1px solid var(--line); }
-  dl > div:first-child, li:first-child { padding-top:0; }
-  dl > div:last-child, li:last-child { border:0; }
+  dl > div, ol li { display:grid; grid-template-columns:120px 1fr; gap:4px 24px; padding:14px 0; border-bottom:1px solid var(--line); }
+  dl > div:first-child, ol li:first-child { padding-top:0; }
+  dl > div:last-child, ol li:last-child { border:0; }
   dt { color:var(--dim); }
   dd { margin:0; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; padding:0; list-style:none; }
+  .chips li { padding:4px 14px; border:1px solid var(--line); border-radius:99px; font-size:.95rem; }
+  .band { margin:0 -24px 56px; padding:48px 24px; border:0; border-radius:24px; background:var(--brand); color:var(--on-brand); }
+  .band + section { border-top:0; padding-top:0; }
+  .band dt { color:inherit; }
+  .band dl > div, .band .chips li { border-color:color-mix(in srgb, var(--on-brand) 45%, transparent); }
   ol { list-style:none; padding:0; }
   .year { font-size:1.7rem; line-height:1.2; color:var(--brand); }
-  li p { color:var(--dim); margin:0; }
+  ol li p { color:var(--dim); margin:0; }
   .snake { grid-template-columns:1fr; }
   .snake img { display:block; width:100%; height:auto; }
   footer { border-top:1px solid var(--line); padding:56px 0 72px; }
@@ -49,7 +55,7 @@
   .links { display:flex; flex-wrap:wrap; gap:8px 24px; }
   @media (max-width:700px) {
     section { grid-template-columns:1fr; padding:40px 0; }
-    dl > div, li { grid-template-columns:1fr; }
+    dl > div, ol li { grid-template-columns:1fr; }
   }
 </style>
 </head>
@@ -57,13 +63,13 @@
 <div class="wrap">
   <nav aria-label="Main">
     <a href="https://github.com/FNICKE"><strong>Sachin Rathod</strong></a>
-    <div><a href="#stack">Stack</a><a href="#path">Path</a><a href="#contact">Contact</a></div>
+    <div><a href="#ai">AI</a><a href="#stack">Stack</a><a href="#path">Path</a><a href="#contact">Contact</a></div>
   </nav>
 
   <main>
     <header>
       <h1>Engineer by degree, <em>builder by habit.</em></h1>
-      <p class="lead">I'm Sachin Rathod, a software engineer and full stack developer in Mumbai. I build websites, web apps and mobile apps, from the database to the interface.</p>
+      <p class="lead">I'm Sachin Rathod, a software engineer and full stack developer in Mumbai. I build websites, web apps and mobile apps, from the database to the interface, and put AI to work inside them.</p>
       <div class="actions">
         <a class="btn main" href="https://sachin.page/">Visit my portfolio</a>
         <a class="btn" href="mailto:rathodsachin0766@gmail.com">Email me</a>
@@ -74,19 +80,27 @@
       <h2>What I do</h2>
       <div>
         <p>I build front ends in Next.js and React, back ends in Node.js and Express, and cross-platform apps in Flutter, with the data in MySQL. Knowing how all the parts fit together lets me take an idea from first sketch to launch.</p>
-        <p>I've freelanced since 2024, shipping online stores, business sites and dashboards for clients. Right now I'm going deeper on TypeScript, cloud deployments and AI-integrated apps.</p>
+        <p>I've freelanced since 2024, shipping online stores, business sites and dashboards for clients. I also build AI agents with LangGraph and LangChain, and chatbots on Groq and Gemini. Right now I'm going deeper on TypeScript, cloud deployments and AI-integrated apps.</p>
       </div>
+    </section>
+
+    <section id="ai" class="band">
+      <h2>AI and agents</h2>
+      <dl>
+        <div><dt>Coding agents</dt><dd><ul class="chips"><li>Claude Code</li><li>OpenAI Codex</li><li>GitHub Copilot</li><li>Cursor</li><li>Antigravity</li><li>OpenCode</li></ul></dd></div>
+        <div><dt>Agents and LLMs</dt><dd><ul class="chips"><li>LangGraph</li><li>LangChain</li><li>Claude</li><li>Gemini</li><li>ChatGPT</li><li>Groq</li></ul></dd></div>
+        <div><dt>Machine learning</dt><dd><ul class="chips"><li>Python</li><li>TensorFlow</li><li>PyTorch</li><li>scikit-learn</li><li>OpenCV</li><li>Pandas</li><li>NumPy</li><li>Jupyter</li></ul></dd></div>
+      </dl>
     </section>
 
     <section id="stack">
       <h2>Tech stack</h2>
       <dl>
-        <div><dt>Frontend</dt><dd>Next.js, React, TypeScript, JavaScript, Vue.js, Angular, HTML, CSS, Sass</dd></div>
-        <div><dt>Backend</dt><dd>Node.js, Express.js, Java, Spring Boot</dd></div>
-        <div><dt>Mobile</dt><dd>Flutter, Dart</dd></div>
-        <div><dt>Database</dt><dd>MySQL, PostgreSQL, MongoDB</dd></div>
-        <div><dt>AI tools</dt><dd>Claude, GitHub Copilot, Cursor, Antigravity, ChatGPT</dd></div>
-        <div><dt>Learning</dt><dd>Redis, TensorFlow</dd></div>
+        <div><dt>Frontend</dt><dd><ul class="chips"><li>Next.js</li><li>React</li><li>Vue.js</li><li>Nuxt.js</li><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Sass</li><li>Tailwind CSS</li><li>Redux</li><li>Three.js</li><li>Vite</li></ul></dd></div>
+        <div><dt>Backend</dt><dd><ul class="chips"><li>Node.js</li><li>Express.js</li><li>Java</li><li>Spring Boot</li><li>Python</li><li>FastAPI</li><li>Flask</li><li>PHP</li><li>Laravel</li></ul></dd></div>
+        <div><dt>Mobile</dt><dd><ul class="chips"><li>Flutter</li><li>Dart</li></ul></dd></div>
+        <div><dt>Database</dt><dd><ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Firebase</li></ul></dd></div>
+        <div><dt>Cloud and tools</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>GitLab</li><li>GitHub Actions</li><li>Docker</li><li>AWS</li><li>Netlify</li><li>VS Code</li></ul></dd></div>
       </dl>
     </section>
 
