@@ -9,10 +9,10 @@
 
 <br><br>
 
-<a href="https://sachin.page/"><img src="https://img.shields.io/badge/Portfolio-sachin.page-d4420c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/sachin-rathod-469168310/"><img src="https://img.shields.io/badge/LinkedIn-Connect-24292f?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:rathodsachin0766@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-24292f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.instagram.com/insane_sachin_666/"><img src="https://img.shields.io/badge/Instagram-Follow-24292f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://sachin.page/"><img src="./assets/icons/badge-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/sachin-rathod-469168310/"><img src="./assets/icons/badge-linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:rathodsachin0766@gmail.com"><img src="./assets/icons/badge-email.svg" alt="Email" /></a>
+<a href="https://www.instagram.com/insane_sachin_666/"><img src="./assets/icons/badge-instagram.svg" alt="Instagram" /></a>
 
 </div>
 
@@ -31,29 +31,37 @@ I'm a software engineer in Mumbai who builds websites, web apps and mobile apps 
 
 **Coding agents I work with**
 
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-<img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge" alt="OpenAI Codex" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-24292f?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-<img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-<img src="https://img.shields.io/badge/OpenCode-3b3b3b?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
+<p>
+<img src="./assets/icons/badge-claude-code.svg" alt="Claude Code" />
+<img src="./assets/icons/badge-openai-codex.svg" alt="OpenAI Codex" />
+<img src="./assets/icons/badge-github-copilot.svg" alt="GitHub Copilot" />
+<img src="./assets/icons/badge-cursor.svg" alt="Cursor" />
+<img src="./assets/icons/badge-antigravity.svg" alt="Antigravity" />
+<img src="./assets/icons/badge-opencode.svg" alt="OpenCode" />
+</p>
 
 **Agent frameworks, models and APIs**
 
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
+<p>
+<img src="./assets/icons/badge-langgraph.svg" alt="LangGraph" />
+<img src="./assets/icons/badge-langchain.svg" alt="LangChain" />
+<img src="./assets/icons/badge-claude.svg" alt="Claude" />
+<img src="./assets/icons/badge-gemini.svg" alt="Gemini" />
+<img src="./assets/icons/badge-chatgpt.svg" alt="ChatGPT" />
+<img src="./assets/icons/badge-groq.svg" alt="Groq" />
+</p>
 
 **Machine learning and computer vision**
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&perline=12" alt="Python, TensorFlow, PyTorch, scikit-learn, OpenCV" />
+<p>
+<img src="./assets/icons/skills-ml.svg" alt="Python, TensorFlow, PyTorch, scikit-learn, OpenCV" />
+</p>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<p>
+<img src="./assets/icons/badge-pandas.svg" alt="Pandas" />
+<img src="./assets/icons/badge-numpy.svg" alt="NumPy" />
+<img src="./assets/icons/badge-jupyter.svg" alt="Jupyter" />
+</p>
 
 </div>
 
@@ -63,19 +71,27 @@ I'm a software engineer in Mumbai who builds websites, web apps and mobile apps 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,vue,nuxtjs,angular,ts,js,html,css,sass,tailwind,redux,threejs,vite&perline=12" alt="Next.js, React, Vue.js, Nuxt.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Redux, Three.js, Vite" />
+<p>
+<img src="./assets/icons/skills-frontend.svg" alt="Next.js, React, Vue.js, Nuxt.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Redux, Three.js, Vite" />
+</p>
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,python,fastapi,flask,php,laravel&perline=12" alt="Node.js, Express.js, Java, Spring Boot, Python, FastAPI, Flask, PHP, Laravel" />
+<p>
+<img src="./assets/icons/skills-backend.svg" alt="Node.js, Express.js, Java, Spring Boot, Python, FastAPI, Flask, PHP, Laravel" />
+</p>
 
 **Mobile and databases**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,mysql,postgres,mongodb,redis,firebase&perline=12" alt="Flutter, Dart, MySQL, PostgreSQL, MongoDB, Redis, Firebase" />
+<p>
+<img src="./assets/icons/skills-mobile-data.svg" alt="Flutter, Dart, MySQL, PostgreSQL, MongoDB, Redis, Firebase" />
+</p>
 
 **Cloud and tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,docker,aws,netlify,vscode&perline=12" alt="Git, GitHub, GitLab, GitHub Actions, Docker, AWS, Netlify, VS Code" />
+<p>
+<img src="./assets/icons/skills-tools.svg" alt="Git, GitHub, GitLab, GitHub Actions, Docker, AWS, Netlify, VS Code" />
+</p>
 
 </div>
 
